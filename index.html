@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baby Shower for Kathleen & Kevin</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display (Serif) and Lora (Serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Applying the serif fonts */
+        body {
+            font-family: 'Lora', serif;
+            background-color: #f0f9ff; /* Light sky blue background */
+            color: #1e3a8a; /* Dark blue text */
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+        }
+        .decoration-line {
+            width: 100px;
+            height: 2px;
+            background-color: #93c5fd; /* Lighter blue accent */
+            margin: 20px auto;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="container mx-auto p-4 sm:p-8 max-w-3xl">
+        
+        <!-- Main Invitation Card -->
+        <div class="bg-white shadow-xl rounded-lg overflow-hidden">
+            
+            <!-- Header Section -->
+            <div class="text-center p-8 sm:p-12 bg-blue-100/50">
+                <h2 class="text-xl sm:text-2xl text-blue-800 tracking-wide">You're Invited to a</h2>
+                <h1 class="text-4xl sm:text-6xl font-bold text-blue-900 my-4">Baby Shower</h1>
+                <h2 class="text-xl sm:text-2xl text-blue-800">Honoring</h2>
+                <h3 class="text-3xl sm:text-4xl font-bold text-blue-900 mt-4">Kathleen & Kevin</h3>
+                <p class="text-lg text-blue-700 mt-2">Awaiting their baby boy!</p>
+            </div>
+            
+            <div class="p-6 sm:p-10">
+                
+                <!-- Event Details Section -->
+                <section class="text-center mb-10">
+                    <h2 class="text-3xl font-bold text-blue-900 mb-4">Event Details</h2>
+                    <div class="decoration-line"></div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-lg">
+                        <!-- Date & Time -->
+                        <div class="text-blue-800">
+                            <h3 class="text-xl font-bold text-blue-900 mb-2">When</h3>
+                            <p>Saturday, December 27th, 2025</p>
+                            <p>12:00 PM – 3:00 PM</p>
+                        </div>
+                        
+                        <!-- Location -->
+                        <div class="text-blue-800">
+                            <h3 class="text-xl font-bold text-blue-900 mb-2">Where</h3>
+                            <p class="font-semibold">Vine & Oak Tavern</p>
+                            <p>100 South Avenue East</p>
+                            <p>Cranford, NJ 07016</p>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Vine+%26+Oak+Tavern+100+South+Avenue+East+Cranford+NJ+07016" 
+                               target="_blank" 
+                               rel="noopener noreferrer"
+                               class="text-blue-600 hover:text-blue-800 transition duration-300 underline mt-1 inline-block">
+                                Get Directions
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 text-lg text-blue-800">
+                        <p>Please join us for a co-ed shower celebrating the parents-to-be.</p>
+                        <p>Children are welcome!</p>
+                    </div>
+                </section>
+
+                <!-- Menu Section -->
+                <section class="mb-10">
+                    <h2 class="text-3xl font-bold text-blue-900 text-center mb-4">Luncheon Menu</h2>
+                    <div class="decoration-line"></div>
+                    <p class="text-center text-lg text-blue-800 mb-6">A 4-course luncheon will be served with your choice of entrée. Please select one when you RSVP.</p>
+                    
+                    <div class="space-y-4 text-blue-900 max-w-xl mx-auto">
+                        <div class="p-4 border border-blue-200 rounded-lg bg-blue-50/30">
+                            <h4 class="font-bold text-lg">Salmon</h4>
+                            <p class="text-sm text-blue-800">Forbidden rice, edamame, ramp butter</p>
+                        </div>
+                        <div class="p-4 border border-blue-200 rounded-lg bg-blue-50/30">
+                            <h4 class="font-bold text-lg">Dutch Country Chicken</h4>
+                            <p class="text-sm text-blue-800">Croquette, spinach, goat's horn peppers, chili jus</p>
+                        </div>
+                        <div class="p-4 border border-blue-200 rounded-lg bg-blue-50/30">
+                            <h4 class="font-bold text-lg">Short Rib Pappardelle</h4>
+                            <p class="text-sm text-blue-800">Braised short ribs, tomato, pecorino romano</p>
+                        </div>
+                        <div class="p-4 border border-blue-200 rounded-lg bg-blue-50/30">
+                            <h4 class="font-bold text-lg">Vegetable Risotto</h4>
+                            <p class="text-sm text-blue-800">Tomatoes, artichoke, fava beans, spinach</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- RSVP Section -->
+                <section class="text-center mb-10">
+                    <h2 class="text-3xl font-bold text-blue-900 mb-4">RSVP</h2>
+                    <div class="decoration-line"></div>
+                    <p class="text-lg text-blue-800">Please RSVP to Dianne Lavelle</p>
+                    <p class="text-2xl font-bold text-blue-900 my-2">973-349-4002</p>
+                    <p class="text-lg text-blue-800">by December 1st, 2025</p>
+                </section>
+
+                <!-- Registry Section -->
+                <section class="text-center">
+                    <h2 class="text-3xl font-bold text-blue-900 mb-4">Gifts & Registry</h2>
+                    <div class="decoration-line"></div>
+                    <p class="text-lg text-blue-800 mb-6">Your love and support are the greatest gifts of all! Should you wish to browse their registry, Kathleen and Kevin are registered at the following places.</p>
+                    
+                    <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                        <!-- Placeholder Links: User can edit the href="#" -->
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="bg-blue-800 text-white py-3 px-6 rounded-lg text-lg hover:bg-blue-700 transition duration-300 shadow-md w-full sm:w-auto">
+                            Amazon
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="bg-blue-800 text-white py-3 px-6 rounded-lg text-lg hover:bg-blue-700 transition duration-300 shadow-md w-full sm:w-auto">
+                            buybuy BABY
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="bg-blue-800 text-white py-3 px-6 rounded-lg text-lg hover:bg-blue-700 transition duration-300 shadow-md w-full sm:w-auto">
+                            Target
+                        </a>
+                    </div>
+                </section>
+                
+            </div>
+            
+            <!-- Footer -->
+            <footer class="text-center p-6 bg-blue-100/50 mt-10">
+                <p class="text-blue-800">We can't wait to celebrate with you!</p>
+            </footer>
+
+        </div>
+    </div>
+
+</body>
+</html>
+
+
